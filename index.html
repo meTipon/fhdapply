@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقديم إدارة شاليه فهد 👑</title>
+    <style>
+        :root {
+            --card-bg: rgba(30, 30, 30, 0.85); /* خلفية شبه شفافة لتظهر الصورة خلفها */
+            --accent-color: #d4af37; /* لون ذهبي */
+            --text-color: #ffffff;
+            --text-secondary: #e0e0e0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* تم وضع رابط الصورة المباشر الخاص بك هنا */
+            background-image: url('https://media.discordapp.net/attachments/1503808504501243985/1509661961426698260/content.png?ex=6a19fdc3&is=6a18ac43&hm=4897125915a338320086e99ae829f5ff68aac294ac4b37863ab8c62c76bb3729&=&format=webp&quality=lossless&width=981&height=552');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            color: var(--text-color);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            background: var(--card-bg);
+            backdrop-filter: blur(8px); /* تأثير ضبابي على الخلفية لزيادة وضوح النص */
+            -webkit-backdrop-filter: blur(8px);
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 32px rgba(0,0,0,0.7);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-top: 6px solid var(--accent-color);
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--accent-color);
+            margin-bottom: 30px; /* تم زيادة المسافة بعد حذف العبارة ليتناسق الشكل */
+            font-size: 28px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 9px;
+            font-weight: bold;
+            color: var(--accent-color);
+            font-size: 15px;
+        }
+
+        input[type="text"], input[type="number"], select, textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+            background: rgba(20, 20, 20, 0.75);
+            color: #fff;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            background: rgba(10, 10, 10, 0.9);
+            box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: var(--accent-color);
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+
+        button:hover {
+            background: #fff;
+            color: #000;
+            box-shadow: 0 0 20px var(--accent-color);
+        }
+
+        .footer-links {
+            margin-top: 30px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+        }
+
+        .map-link {
+            display: inline-block;
+            color: #00a2ff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .map-link:hover {
+            color: #fff;
+            text-shadow: 0 0 10px #00a2ff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>👑 تقديم إدارة شاليه فهد</h1>
+
+    <!-- استبدل الرابط أدناه برابط نموذج Formspree الخاص بك ليتم إرسال الإجابات للديسكورد -->
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        
+        <!-- السؤال 1 -->
+        <div class="form-group">
+            <label for="name">1. اسمك:</label>
+            <input type="text" id="name" name="الاسم" placeholder="اكتب اسمك هنا" required>
+        </div>
+
+        <!-- السؤال 2 -->
+        <div class="form-group">
+            <label for="discord">2. اسم حسابك في الديسكورد:</label>
+            <input type="text" id="discord" name="حساب_الديسكورد" placeholder="مثال: kamal" required>
+        </div>
+
+        <!-- السؤال 3 -->
+        <div class="form-group">
+            <label for="age">3. كم عمرك؟</label>
+            <input type="number" id="age" name="العمر" placeholder="اكتب عمرك بالأرقام" min="1" required>
+        </div>
+
+        <!-- السؤال 4 -->
+        <div class="form-group">
+            <label for="account_age">4. كم عمر حسابك (في روبلكس)؟</label>
+            <input type="text" id="account_age" name="عمر_الحساب" placeholder="مثال: سنتين، 5 أشهر..." required>
+        </div>
+
+        <!-- السؤال 5 -->
+        <div class="form-group">
+            <label for="mic">5. هل عندك مايك؟</label>
+            <select id="mic" name="وجود_مايك" required>
+                <option value="" disabled selected>اختر الإجابة</option>
+                <option value="نعم">نعم، متوفر شغال</option>
+                <option value="لا">لا، غير متوفر</option>
+            </select>
+        </div>
+
+        <!-- السؤال 6 -->
+        <div class="form-group">
+            <label for="rules">6. هل تقدر تلتزم بالقوانين؟</label>
+            <select id="rules" name="الالتزام_بالقوانين" required>
+                <option value="" disabled selected>اختر الإجابة</option>
+                <option value="نعم بالتأكيد">نعم بالتأكيد، وبشكل صارم</option>
+                <option value="لا أستطيع">لا أستطيع</option>
+            </select>
+        </div>
+
+        <!-- السؤال 7 -->
+        <div class="form-group">
+            <label for="hours">7. كم تقدر تتواجد من ساعة في اليوم؟</label>
+            <input type="text" id="hours" name="ساعات_التواجد" placeholder="مثال: 3 إلى 5 ساعات يومياً" required>
+        </div>
+
+        <!-- السؤال 8 -->
+        <div class="form-group">
+            <label for="previous_admin">8. هل كنت إداري في سيرفر سابق؟ وإذا كنت إداري اذكر اسم السيرفر:</label>
+            <textarea id="previous_admin" name="الخبرة_السابقة_وأسماء_السيرفرات" rows="3" placeholder="اذكر السيرفرات والرتب السابقة، أو اكتب (لا) إذا لم تكن إدارياً من قبل" required></textarea>
+        </div>
+
+        <!-- السؤال 9 -->
+        <div class="form-group">
+            <label for="skills">9. خبراتك:</label>
+            <textarea id="skills" name="الخبرات_العامة" rows="4" placeholder="اشرح خبراتك في التعامل مع اللاعبين والمشاكل والإشراف..." required></textarea>
+        </div>
+
+        <!-- زر الإرسال -->
+        <button type="submit">إرسال التقديم فوراً ⚡</button>
+    </form>
+
+    <!-- أسفل الموقع: رابط ماب روبلكس -->
+    <div class="footer-links">
+        <a href="https://www.roblox.com/fr/games/87819432135496/unnamed" target="_blank" class="map-link">🎮 اضغط هنا لزيارة ماب شاليه فهد على روبلكس</a>
+    </div>
+</div>
+
+</body>
+</html>
